@@ -195,10 +195,4 @@ vercel --prod
 - ⚠️ Health risk scoring (diabetes, heart)
 - 🤖 24/7 healthcare chatbot
 
-## 📄 License
 
-MIT License — Free to use for educational and commercial purposes.
-
-## 🙏 Credits
-
-Built with ❤️ using MERN Stack + AI/ML
