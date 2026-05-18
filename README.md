@@ -37,7 +37,7 @@ smart-healthcare-system/
 ### 1. Clone & Install
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/golladeepa/PulseAI--AI-Powered-Smart-Healthcare-Appointment-System.git
 cd smart-healthcare-system
 ```
 
