@@ -1,0 +1,31 @@
+{
+  "name": "smart-healthcare-system",
+  "version": "1.0.0",
+  "description": "AI-Powered Smart Healthcare Appointment System — MERN Stack",
+  "private": true,
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "dev:backend":   "npm run dev --prefix backend",
+    "dev:frontend":  "npm run dev --prefix frontend",
+    "dev":           "concurrently -n \"Backend,Frontend\" -c \"blue,green\" \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "seed":          "npm run seed --prefix backend",
+    "build:frontend":"npm run build --prefix frontend",
+    "start:backend": "npm start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "Smart Healthcare System",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/smart-healthcare-system"
+  },
+  "keywords": [
+    "healthcare", "mern", "react", "nodejs", "mongodb", "ai", "appointment",
+    "telemedicine", "fastapi", "tailwindcss", "jwt", "full-stack"
+  ]
+}
